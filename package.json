@@ -1,0 +1,12 @@
+{
+    "name": "gestaoestetica",
+    "version": "1.0.0",
+    "description": "Sistema CRUD de estetica automotiva",
+    "main": "servicos.js",
+    "scripts": {
+        "start": "node servicos.js"
+    },
+    "dependencies": {
+        "readline-sync": "^1.4.10"
+    }
+}

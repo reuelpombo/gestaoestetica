@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <!-- TÍTULO DO SISTEMA -->
+    <h2>Gestão de Estética Automotiva</h2>
+    <p>Bem-vindo ao sistema!</p>
+
+    <hr>
+
+    <!-- FORMULÁRIO DE LANÇAMENTO -->
+    <h3>Lançamento de serviço</h3>
+
+    <input id="cliente" placeholder="Nome do cliente"><br>
+    <input id="veiculo" placeholder="Veículo"><br>
+    <input id="placa" placeholder="Placa"><br>
+    <input id="servico" placeholder="Serviço realizado"><br>
+    <input id="valor" type="number" placeholder="Valor"><br>
+
+    <!-- BOTÕES DE CADASTRO E LIMPEZA -->
+    <button onclick="cadastrar()">Cadastrar e gerar nota</button>
+    <button onclick="limpar()">Limpar</button>
+
+    <hr>
+
+    <!-- NOTA DE SERVIÇO -->
+    <h3>Nota de serviço</h3>
+
+    <pre id="nota"></pre>
+
+    <button onclick="imprimir()">Imprimir nota</button>
+
+    <hr>
+
+    <!-- TABELA DE SERVIÇOS -->
+    <h3>Serviços realizados</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Cliente</th>
+                <th>Veículo</th>
+                <th>Placa</th>
+                <th>Serviço</th>
+                <th>Valor</th>
+                <th>Data</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <!-- REGISTROS GERADOS PELO JAVASCRIPT -->
+        <tbody id="lista"></tbody>
+    </table>
+
+    <hr>
+
+    <!-- RESUMO FINANCEIRO -->
+    <h3>Resumo financeiro</h3>
+
+    <p>Quantidade de serviços: <span id="quantidade">0</span></p>
+    <p>Faturamento total: <span id="total">R$ 0,00</span></p>
+
+    <hr>
+
+    <!-- BOTÃO DE SAÍDA -->
+    <button onclick="sair()">Sair</button>
+
+    <!-- CONEXÃO COM JAVASCRIPT -->
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
